@@ -68,6 +68,10 @@ Assuming you are in the source directory, the bot can be built and installed via
 docker buildx build -t midnight-lyrics-bot .
 ```
 
+### Building on Github
+
+Github actions builds a new Docker image and publishes when a new release on Github is made, either on Github or using `git tag v1.x.x && git push origin v1.x.x`.
+
 ### Running the bot
 
 Running the bot requires the above mentioned environment variables set, which can be done via `--env` or (preferably) via `--env-file`:
